@@ -11,13 +11,18 @@
 | session_token   | string    | not null, indexed, unique |
 
 ## `homes`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| title       | string    | not null              |
-| description | text      | not null              |
-| price       | float     | not null              |
-| location    | string    | not null              |
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| title         | string    | not null              |
+| description   | text      | not null              |
+| price         | float     | not null              |
+| location      | string    | not null              |
+| longitude     | float     | not null              |
+| latitude      | float     | not null              |
+| num_bedrooms  | integer   | not null              |
+| num_bathrooms | integer   | not null              |
+| max_guests    | integer   | not null              |
 
 ## `bookings`
 | column name | data type | details                        |
@@ -27,7 +32,8 @@
 | home_id     | integer   | not null, foreign key, indexed |
 | start_date  | date      | not null                       |
 | end_date    | date      | not null                       |
-
+| num_guests  | integer   | not null                       |
+ 
 ## `reviews`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -35,4 +41,4 @@
 | home_id     | integer   | not null, indexed     |
 | user_id     | integer   | not null, indexed     |
 | rating      | integer   | not null              |
-| review      | text      | not null              |
+| body        | text      | not null              |
