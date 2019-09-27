@@ -78,5 +78,16 @@ entities: {
 
   }
 
+  session: { currentUserId: 2 }
+  
+  ui: {
+    loading: true/false
+  }
+
+  errors: {
+    login: ["Incorrect username/password combination"],
+    bookings: ["Dates entered are unavailable", "Must be logged in to create a booking"]
+  }
+
 }
 ```
