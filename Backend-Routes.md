@@ -12,7 +12,7 @@
 
 ## `users`
 
-* `GET /api/users` - returns user information
+* `GET /api/users/:id` - returns user information
 * `POST /api/users` - sign up
 
 ## `sessions`
@@ -28,7 +28,14 @@
 * `PATCH /api/homes/:id` - edits a home listing
 * `DELETE /api/homes/:id` - deletes a home listing
 
+## `bookings`
+
+* `POST /api/homes/:home_id/bookings` - creates a new booking
+* `PATCH /api/homes/:home_id/bookings` - edits an existing booking
+* `DELETE /api/homes/:home_id/bookings` - deletes a booking
+
 ## `reviews`
 
 * `POST /api/homes/:home_id/reviews` - creates a new review
+* `PATCH /api/homes/:home_id/reviews` - edits an existing review
 * `DELETE /api/homes/:home_id/reviews` - deletes a review
