@@ -32,7 +32,7 @@
 
 * `POST /api/homes/:home_id/bookings` - creates a new booking
 * `PATCH /api/homes/:home_id/bookings/:id` - edits an existing booking
-* `DELETE /api/homes/:home_id/bookings/:id` - deletes a booking
+* `DELETE /api/homes/:home_id/bookings` - deletes a booking
 
 ## `reviews`
 
